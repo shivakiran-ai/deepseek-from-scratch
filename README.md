@@ -12,11 +12,11 @@
 
 <br/>
 
-[![Topics Complete](https://img.shields.io/badge/Topics%20Complete-16%20%2F%2026-1A56A0?style=for-the-badge)](.)
+[![Topics Complete](https://img.shields.io/badge/Topics%20Complete-17%20%2F%2026-1A56A0?style=for-the-badge)](.)
 [![Stage 1](https://img.shields.io/badge/Stage%201%20%7C%20Foundations-3%2F3-22C55E?style=for-the-badge)](.)
 [![Stage 2](https://img.shields.io/badge/Stage%202%20%7C%20Attention%20%26%20KV%20Cache-6%2F6-22C55E?style=for-the-badge)](.)
 [![Stage 3](https://img.shields.io/badge/Stage%203%20%7C%20MLA%20%26%20RoPE-6%2F6-22C55E?style=for-the-badge)](.)
-[![Stage 4](https://img.shields.io/badge/Stage%204%20%7C%20Mixture%20of%20Experts-1%2F4-2E75B6?style=for-the-badge)](.)
+[![Stage 4](https://img.shields.io/badge/Stage%204%20%7C%20Mixture%20of%20Experts-2%2F4-2E75B6?style=for-the-badge)](.)
 [![Stage 5](https://img.shields.io/badge/Stage%205%20%7C%20Multi--Token%20Prediction-0%2F3-6B7280?style=for-the-badge)](.)
 [![Stage 6](https://img.shields.io/badge/Stage%206%20%7C%20Quantization-0%2F3-6B7280?style=for-the-badge)](.)
 [![Stage 7](https://img.shields.io/badge/Stage%207%20%7C%20Summary-0%2F1-6B7280?style=for-the-badge)](.)
@@ -55,12 +55,12 @@ Read the `README.md` first. Run the notebook to see it in action. Open the `.doc
 ## Progress
 
 ```
-Overall  ██████████████████████████░░░░░░░░░░░░░░░░  16 / 26 topics complete
+Overall  ███████████████████████████░░░░░░░░░░░░░░░  17 / 26 topics complete
 
 Stage 1  Foundations             ████████████████████  3 / 3  ✅ COMPLETE
 Stage 2  Attention & KV Cache    ████████████████████  6 / 6  ✅ COMPLETE
 Stage 3  MLA & RoPE              ████████████████████  6 / 6  ✅ COMPLETE
-Stage 4  Mixture of Experts      █████░░░░░░░░░░░░░░░  1 / 4  ← active
+Stage 4  Mixture of Experts      ██████████░░░░░░░░░░  2 / 4  ← active
 Stage 5  Multi-Token Prediction  ░░░░░░░░░░░░░░░░░░░░  0 / 3
 Stage 6  Quantization            ░░░░░░░░░░░░░░░░░░░░  0 / 3
 Stage 7  Summary                 ░░░░░░░░░░░░░░░░░░░░  0 / 1
@@ -121,7 +121,7 @@ Stage 7  Summary                 ░░░░░░░░░░░░░░░�
 | # | Topic | Status | Core Concept |
 |---|-------|:------:|--------------|
 | 16 | [Mixture of Experts — Introduction](./16_moe_intro/README.md) | ✅ | Experts replace the FFN · sparsity · router and top-k · −∞ mask and softmax · worked example with 3 experts · total vs active params |
-| 17 | [MoE Load-Balancing Techniques](./17_moe_load_balancing/README.md) | 🔲 | Auxiliary loss · load balancing loss · capacity factor · token dropping |
+| 17 | [MoE Load-Balancing Techniques](./17_moe_load_balancing/README.md) | ✅ | Expert importance and CV² auxiliary loss · load-balancing loss α·N·Σ fᵢpᵢ · expert capacity and capacity factor · token dropping |
 | 18 | [DeepSeek's Mixture of Experts](./18_deepseek_moe/README.md) | 🔲 | Fine-grained experts · shared experts · auxiliary-loss-free balancing |
 | 19 | [Mixture of Experts — Coded](./19_moe_code/README.md) | 🔲 | DeepSeek-style MoE layer from scratch in PyTorch |
 
@@ -248,7 +248,7 @@ deepseek-from-scratch/
 ├── 14_rotary_positional_encoding/           ✅ Complete
 ├── 15_deepseek_mla_rope/                    ✅ Complete
 ├── 16_moe_intro/                            ✅ Complete
-├── 17_moe_load_balancing/                   🔲 Planned
+├── 17_moe_load_balancing/                   ✅ Complete
 ├── 18_deepseek_moe/                         🔲 Planned
 ├── 19_moe_code/                             🔲 Planned
 ├── 20_mtp_intro/                            🔲 Planned
